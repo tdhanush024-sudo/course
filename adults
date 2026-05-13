@@ -1,0 +1,1547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Dhanush | Google Ads & Meta Ads Expert | More Leads. Less Waste.</title>
+<meta name="description" content="Digital Dhanush — Freelance Google Ads & Meta Ads specialist in Coimbatore. Data-driven campaigns that reduce cost-per-lead and grow your revenue. Free audit available.">
+<meta name="keywords" content="Google Ads freelancer India, Meta Ads expert Coimbatore, Facebook Ads specialist Tamil Nadu, PPC expert India, paid ads freelancer, Google Ads consultant Coimbatore">
+<meta property="og:title" content="Digital Dhanush | Google Ads & Meta Ads Specialist">
+<meta property="og:description" content="Turn ad spend into real revenue. Google & Meta Ads campaigns built to convert — not just click.">
+<meta property="og:type" content="website">
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;600;700&family=Cabinet+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --ink: #080706;
+  --ink2: #161412;
+  --ink3: #221e1b;
+  --gold: #F0A500;
+  --gold2: #FFB930;
+  --gold-dim: rgba(240,165,0,0.12);
+  --gold-glow: rgba(240,165,0,0.25);
+  --cream: #FBF6EE;
+  --cream2: #F5EDD8;
+  --w60: rgba(255,255,255,0.6);
+  --w40: rgba(255,255,255,0.4);
+  --w20: rgba(255,255,255,0.15);
+  --w08: rgba(255,255,255,0.06);
+  --g-blue: #4285F4;
+  --m-blue: #1877F2;
+  --success: #22C55E;
+  --r: 10px;
+  --r2: 18px;
+}
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background: var(--ink);
+  color: #fff;
+  overflow-x: hidden;
+  cursor: default;
+}
+::selection { background: var(--gold); color: var(--ink); }
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--ink); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 4px; }
+
+/* ── NOISE TEXTURE OVERLAY ── */
+body::before {
+  content: ''; position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+  opacity: 0.4;
+}
+
+/* ── STICKY AUDIT BAR ── */
+.audit-bar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+  background: var(--gold); color: var(--ink);
+  text-align: center; padding: 0.55rem 1rem;
+  font-size: 0.82rem; font-weight: 700; letter-spacing: 0.02em;
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+  animation: slideDown 0.4s ease;
+}
+@keyframes slideDown { from { transform: translateY(-100%); } to { transform: translateY(0); } }
+.audit-bar a {
+  background: var(--ink); color: var(--gold);
+  padding: 0.25rem 0.8rem; border-radius: 20px;
+  font-size: 0.78rem; text-decoration: none; font-weight: 700;
+  transition: background 0.2s;
+}
+.audit-bar a:hover { background: var(--ink3); }
+.bar-close {
+  position: absolute; right: 1rem;
+  background: none; border: none; color: var(--ink);
+  cursor: pointer; font-size: 1.2rem; line-height: 1; opacity: 0.6;
+}
+
+/* ── NAV ── */
+nav {
+  position: fixed; top: 36px; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1rem 4%;
+  transition: background 0.3s, top 0.3s, backdrop-filter 0.3s;
+}
+nav.scrolled {
+  top: 0; background: rgba(8,7,6,0.92);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(240,165,0,0.1);
+}
+.logo {
+  font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.35rem;
+  color: #fff; text-decoration: none; letter-spacing: -0.03em;
+}
+.logo em { color: var(--gold); font-style: normal; }
+.nav-mid { display: flex; gap: 1.8rem; list-style: none; }
+.nav-mid a {
+  color: var(--w60); font-size: 0.875rem; text-decoration: none;
+  transition: color 0.2s; font-weight: 400;
+}
+.nav-mid a:hover { color: #fff; }
+.nav-right { display: flex; gap: 0.75rem; align-items: center; }
+.btn-wa {
+  display: flex; align-items: center; gap: 7px;
+  background: rgba(37,211,102,0.12); border: 1px solid rgba(37,211,102,0.3);
+  color: #25D366; padding: 0.5rem 1rem; border-radius: 40px;
+  font-size: 0.82rem; font-weight: 500; text-decoration: none;
+  transition: background 0.2s;
+}
+.btn-wa:hover { background: rgba(37,211,102,0.2); }
+.btn-gold {
+  background: var(--gold); color: var(--ink);
+  padding: 0.55rem 1.3rem; border-radius: 40px;
+  font-weight: 700; font-size: 0.875rem; text-decoration: none; border: none; cursor: pointer;
+  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+  display: inline-flex; align-items: center; gap: 6px;
+}
+.btn-gold:hover { background: var(--gold2); transform: translateY(-1px); box-shadow: 0 6px 20px var(--gold-glow); }
+
+/* ── HERO ── */
+.hero {
+  min-height: 100vh; display: flex; flex-direction: column;
+  justify-content: center; padding: 10rem 4% 5rem;
+  position: relative; overflow: hidden;
+}
+.hero-orb {
+  position: absolute; border-radius: 50%; pointer-events: none;
+  filter: blur(80px);
+}
+.orb1 { width: 600px; height: 600px; background: rgba(240,165,0,0.08); top: -100px; right: -100px; animation: drift 12s ease-in-out infinite; }
+.orb2 { width: 400px; height: 400px; background: rgba(66,133,244,0.06); bottom: 0; left: -80px; animation: drift 9s ease-in-out infinite reverse; }
+.orb3 { width: 300px; height: 300px; background: rgba(24,119,242,0.05); top: 40%; right: 20%; animation: drift 15s ease-in-out infinite 3s; }
+@keyframes drift {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(30px, -20px) scale(1.05); }
+  66% { transform: translate(-20px, 30px) scale(0.95); }
+}
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  border: 1px solid rgba(240,165,0,0.25); background: rgba(240,165,0,0.07);
+  padding: 0.4rem 0.9rem; border-radius: 40px;
+  font-size: 0.78rem; font-weight: 500; color: var(--gold);
+  width: fit-content; margin-bottom: 1.8rem;
+  animation: fadeUp 0.5s ease both;
+}
+.live-dot {
+  width: 7px; height: 7px; border-radius: 50%; background: #22C55E;
+  box-shadow: 0 0 0 0 rgba(34,197,94,0.4);
+  animation: ping 1.8s ease infinite;
+}
+@keyframes ping {
+  0% { box-shadow: 0 0 0 0 rgba(34,197,94,0.5); }
+  70% { box-shadow: 0 0 0 8px rgba(34,197,94,0); }
+  100% { box-shadow: 0 0 0 0 rgba(34,197,94,0); }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.hero h1 {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(3rem, 7vw, 5.8rem);
+  font-weight: 800; line-height: 0.95;
+  letter-spacing: -0.04em;
+  margin-bottom: 1.5rem;
+  animation: fadeUp 0.5s 0.08s ease both;
+}
+.h1-line2 { display: block; color: var(--gold); }
+.hero-sub {
+  font-size: clamp(1rem, 1.8vw, 1.15rem);
+  color: var(--w60); line-height: 1.7; font-weight: 300;
+  max-width: 540px; margin-bottom: 2.5rem;
+  animation: fadeUp 0.5s 0.16s ease both;
+}
+.hero-sub strong { color: #fff; font-weight: 500; }
+.hero-ctas {
+  display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 3.5rem;
+  animation: fadeUp 0.5s 0.24s ease both;
+}
+.btn-lg {
+  padding: 0.95rem 2.2rem; border-radius: 50px;
+  font-weight: 700; font-size: 1rem; text-decoration: none; cursor: pointer; border: none;
+  display: inline-flex; align-items: center; gap: 8px; transition: all 0.25s;
+}
+.btn-lg.primary { background: var(--gold); color: var(--ink); }
+.btn-lg.primary:hover { background: var(--gold2); transform: translateY(-2px); box-shadow: 0 10px 30px var(--gold-glow); }
+.btn-lg.ghost { background: transparent; color: #fff; border: 1px solid var(--w20); }
+.btn-lg.ghost:hover { border-color: rgba(255,255,255,0.4); transform: translateY(-2px); }
+.hero-trust {
+  display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap;
+  animation: fadeUp 0.5s 0.32s ease both;
+}
+.trust-avatars { display: flex; }
+.trust-avatars span {
+  width: 36px; height: 36px; border-radius: 50%; border: 2px solid var(--ink);
+  background: linear-gradient(135deg, var(--gold), #c47d00);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.7rem; font-weight: 700; color: var(--ink); margin-left: -10px;
+}
+.trust-avatars span:first-child { margin-left: 0; }
+.trust-text { font-size: 0.85rem; color: var(--w60); }
+.trust-text strong { color: #fff; }
+.trust-sep { width: 1px; height: 30px; background: var(--w20); }
+.trust-badge {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 0.82rem; color: var(--w60);
+}
+.trust-badge .icon { font-size: 1.2rem; }
+
+/* ── PLATFORM LOGOS STRIP ── */
+.platforms-strip {
+  padding: 1.5rem 4%;
+  border-top: 1px solid var(--w08); border-bottom: 1px solid var(--w08);
+  background: var(--ink2);
+  display: flex; align-items: center; justify-content: center;
+  gap: 3rem; flex-wrap: wrap;
+  position: relative; z-index: 1;
+}
+.platform-logo {
+  display: flex; align-items: center; gap: 8px;
+  opacity: 0.45; transition: opacity 0.2s;
+  font-size: 0.82rem; font-weight: 600; letter-spacing: 0.02em;
+  color: #fff;
+}
+.platform-logo:hover { opacity: 0.85; }
+.plat-icon {
+  width: 28px; height: 28px; border-radius: 6px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem;
+}
+.plat-g { background: #fff; }
+.plat-m { background: #1877F2; }
+.plat-ga { background: #E37400; }
+.cert-badge {
+  display: flex; align-items: center; gap: 6px;
+  background: rgba(240,165,0,0.1); border: 1px solid rgba(240,165,0,0.2);
+  padding: 0.35rem 0.8rem; border-radius: 20px;
+  font-size: 0.75rem; color: var(--gold); font-weight: 600; opacity: 1 !important;
+}
+
+/* ── SECTIONS ── */
+section { padding: 6rem 4%; position: relative; z-index: 1; }
+.tag {
+  display: inline-block; font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 0.7rem;
+  padding: 0.25rem 0.75rem; background: var(--gold-dim); border-radius: 20px;
+}
+.section-h {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(1.9rem, 3.5vw, 2.8rem);
+  font-weight: 800; line-height: 1.1; letter-spacing: -0.03em;
+  margin-bottom: 0.8rem;
+}
+.section-sub {
+  font-size: 1rem; color: var(--w60); line-height: 1.7;
+  max-width: 520px; font-weight: 300;
+}
+
+/* ── ROI CALCULATOR ── */
+.calc-section { background: var(--ink2); }
+.calc-wrapper {
+  max-width: 900px; margin: 3rem auto 0;
+  background: var(--ink3);
+  border: 1px solid rgba(240,165,0,0.2);
+  border-radius: 24px; overflow: hidden;
+}
+.calc-header {
+  background: linear-gradient(135deg, rgba(240,165,0,0.15), rgba(240,165,0,0.05));
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid rgba(240,165,0,0.15);
+  display: flex; align-items: center; gap: 12px;
+}
+.calc-header h3 { font-family: 'Syne', sans-serif; font-size: 1.1rem; font-weight: 700; }
+.calc-header p { font-size: 0.85rem; color: var(--w60); margin-top: 2px; }
+.calc-body { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+@media (max-width: 700px) { .calc-body { grid-template-columns: 1fr; } }
+.calc-inputs { padding: 2rem; border-right: 1px solid var(--w08); }
+@media (max-width: 700px) { .calc-inputs { border-right: none; border-bottom: 1px solid var(--w08); } }
+.calc-results { padding: 2rem; }
+.input-group { margin-bottom: 1.4rem; }
+.input-group label {
+  display: flex; justify-content: space-between;
+  font-size: 0.82rem; color: var(--w60); margin-bottom: 0.6rem; font-weight: 500;
+}
+.input-group label span { color: var(--gold); font-weight: 700; }
+.slider {
+  -webkit-appearance: none; appearance: none;
+  width: 100%; height: 4px; border-radius: 4px; outline: none;
+  background: linear-gradient(to right, var(--gold) 0%, var(--gold) 50%, rgba(255,255,255,0.1) 50%);
+  cursor: pointer;
+}
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 18px; height: 18px;
+  border-radius: 50%; background: var(--gold);
+  border: 2px solid var(--ink); cursor: pointer;
+  box-shadow: 0 0 0 3px var(--gold-glow);
+}
+.result-row {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 0.9rem 0; border-bottom: 1px solid var(--w08);
+}
+.result-row:last-child { border-bottom: none; }
+.result-label { font-size: 0.85rem; color: var(--w60); }
+.result-val { font-family: 'Syne', sans-serif; font-size: 1.1rem; font-weight: 700; color: #fff; }
+.result-val.highlight { color: var(--gold); font-size: 1.4rem; }
+.result-val.green { color: var(--success); }
+.calc-note { font-size: 0.75rem; color: var(--w40); margin-top: 1rem; line-height: 1.5; }
+
+/* ── SERVICES ── */
+.services-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem; margin-top: 3rem;
+}
+.svc-card {
+  border-radius: var(--r2); padding: 2.5rem;
+  border: 1px solid var(--w08);
+  position: relative; overflow: hidden;
+  transition: transform 0.3s, border-color 0.3s;
+  background: var(--ink2);
+}
+.svc-card:hover { transform: translateY(-5px); border-color: rgba(240,165,0,0.3); }
+.svc-card.google-card { background: linear-gradient(140deg, rgba(66,133,244,0.07) 0%, var(--ink2) 60%); }
+.svc-card.meta-card { background: linear-gradient(140deg, rgba(24,119,242,0.07) 0%, var(--ink2) 60%); }
+.svc-platform {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 0.4rem 0.9rem; border-radius: 20px; margin-bottom: 1.5rem;
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em;
+}
+.svc-platform.g { background: rgba(66,133,244,0.12); color: #7EB4FF; border: 1px solid rgba(66,133,244,0.2); }
+.svc-platform.m { background: rgba(24,119,242,0.12); color: #7EB4FF; border: 1px solid rgba(24,119,242,0.2); }
+.svc-card h3 {
+  font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 800;
+  margin-bottom: 0.8rem; letter-spacing: -0.02em;
+}
+.svc-card > p { font-size: 0.93rem; color: var(--w60); line-height: 1.7; margin-bottom: 1.8rem; }
+.svc-list { list-style: none; }
+.svc-list li {
+  display: flex; align-items: flex-start; gap: 10px;
+  font-size: 0.875rem; color: rgba(255,255,255,0.75);
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--w08);
+}
+.svc-list li:last-child { border-bottom: none; }
+.tick {
+  width: 20px; height: 20px; border-radius: 50%;
+  background: rgba(240,165,0,0.12); border: 1px solid rgba(240,165,0,0.25);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; font-size: 0.65rem; color: var(--gold); margin-top: 1px;
+}
+/* Ad preview mockup */
+.ad-preview {
+  margin-top: 2rem; border-radius: var(--r);
+  border: 1px solid var(--w08); overflow: hidden;
+  background: rgba(0,0,0,0.3);
+}
+.ad-preview-header {
+  padding: 0.6rem 0.9rem;
+  background: rgba(255,255,255,0.03);
+  border-bottom: 1px solid var(--w08);
+  font-size: 0.7rem; color: var(--w40);
+  display: flex; align-items: center; gap: 6px;
+}
+.ad-dot { width: 6px; height: 6px; border-radius: 50%; }
+.ad-dot.r { background: #FF5F57; }
+.ad-dot.y { background: #FEBC2E; }
+.ad-dot.g { background: #28C840; }
+.ad-content { padding: 1rem; }
+.ad-label {
+  display: inline-block; font-size: 0.6rem; font-weight: 700; letter-spacing: 0.08em;
+  background: #006621; color: #fff; padding: 1px 5px; border-radius: 2px; margin-bottom: 0.4rem;
+}
+.ad-label.s { background: #4285F4; }
+.ad-title { font-size: 0.9rem; color: #1a73e8; font-weight: 500; margin-bottom: 0.2rem; }
+.ad-url { font-size: 0.7rem; color: #006621; margin-bottom: 0.3rem; }
+.ad-desc { font-size: 0.75rem; color: rgba(255,255,255,0.5); line-height: 1.4; }
+/* Meta ad preview */
+.meta-ad-prev {
+  background: rgba(255,255,255,0.04);
+  border-radius: 8px; padding: 1rem; margin-top: 2rem;
+  border: 1px solid var(--w08);
+}
+.meta-ad-top { display: flex; align-items: center; gap: 8px; margin-bottom: 0.8rem; }
+.meta-avatar {
+  width: 32px; height: 32px; border-radius: 50%;
+  background: linear-gradient(135deg, #1877F2, #42B0FF);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.7rem; font-weight: 700; color: #fff;
+}
+.meta-ad-name { font-size: 0.8rem; font-weight: 600; }
+.meta-ad-spon { font-size: 0.65rem; color: var(--w40); }
+.meta-ad-img {
+  width: 100%; height: 80px; border-radius: 6px;
+  background: linear-gradient(135deg, #1877F2 0%, #0D5DBD 100%);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.75rem; color: rgba(255,255,255,0.7);
+  margin-bottom: 0.7rem; font-weight: 500;
+}
+.meta-ad-cta {
+  width: 100%; padding: 0.5rem;
+  background: #1877F2; color: #fff; border: none; border-radius: 6px;
+  font-size: 0.8rem; font-weight: 600; cursor: pointer;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* ── INDUSTRY SELECTOR ── */
+.industry-section { background: var(--ink2); }
+.industry-tabs {
+  display: flex; gap: 0.6rem; flex-wrap: wrap; margin: 2rem 0 1.5rem;
+}
+.ind-tab {
+  padding: 0.5rem 1.1rem; border-radius: 30px;
+  background: var(--w08); border: 1px solid var(--w20);
+  color: var(--w60); font-size: 0.85rem; cursor: pointer;
+  transition: all 0.2s; font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 400;
+}
+.ind-tab.active { background: var(--gold); color: var(--ink); border-color: var(--gold); font-weight: 700; }
+.ind-tab:hover:not(.active) { border-color: rgba(255,255,255,0.3); color: #fff; }
+.industry-content {
+  background: var(--ink3); border-radius: var(--r2);
+  border: 1px solid var(--w08); padding: 2.5rem;
+  display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.5rem;
+}
+@media (max-width: 700px) { .industry-content { grid-template-columns: 1fr; } }
+.ind-metric { text-align: center; padding: 1.5rem; background: var(--w08); border-radius: var(--r); }
+.ind-metric .num {
+  font-family: 'Syne', sans-serif; font-size: 2rem; font-weight: 800;
+  color: var(--gold); line-height: 1; margin-bottom: 0.3rem;
+}
+.ind-metric .label { font-size: 0.8rem; color: var(--w60); }
+.ind-story {
+  grid-column: 1 / -1;
+  background: rgba(240,165,0,0.06); border: 1px solid rgba(240,165,0,0.15);
+  border-radius: var(--r); padding: 1.2rem;
+  font-size: 0.9rem; color: rgba(255,255,255,0.75); line-height: 1.7;
+  font-style: italic;
+}
+@media (max-width: 700px) { .ind-story { grid-column: 1; } }
+
+/* ── NUMBERS (ANIMATED COUNTERS) ── */
+.numbers-section {
+  background: linear-gradient(135deg, var(--ink2) 0%, var(--ink) 100%);
+  position: relative; overflow: hidden;
+}
+.numbers-section::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse 60% 80% at 50% 50%, rgba(240,165,0,0.06) 0%, transparent 70%);
+}
+.numbers-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1px; background: var(--w08); border-radius: var(--r2); overflow: hidden;
+  margin-top: 3rem; position: relative; z-index: 1;
+}
+.num-card {
+  background: var(--ink2); padding: 2.5rem 2rem; text-align: center;
+  transition: background 0.3s;
+}
+.num-card:hover { background: var(--ink3); }
+.counter {
+  font-family: 'Syne', sans-serif;
+  font-size: 3rem; font-weight: 800; color: var(--gold);
+  line-height: 1; display: block; margin-bottom: 0.4rem;
+}
+.num-card p { font-size: 0.82rem; color: var(--w60); line-height: 1.4; }
+
+/* ── PROCESS ── */
+.process-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem; margin-top: 3rem; position: relative;
+}
+.process-grid::before {
+  content: ''; position: absolute;
+  top: 36px; left: 10%; right: 10%; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(240,165,0,0.4), transparent);
+}
+.proc-step { text-align: center; }
+.step-ring {
+  width: 56px; height: 56px; border-radius: 50%;
+  background: var(--ink2); border: 2px solid rgba(240,165,0,0.4);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 800; color: var(--gold);
+  margin: 0 auto 1.2rem; position: relative; z-index: 1;
+  transition: background 0.3s, border-color 0.3s;
+}
+.proc-step:hover .step-ring { background: var(--gold-dim); border-color: var(--gold); }
+.proc-step h4 { font-family: 'Syne', sans-serif; font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+.proc-step p { font-size: 0.82rem; color: var(--w60); line-height: 1.5; }
+
+/* ── WHY ME ── */
+.why-section { background: var(--ink2); }
+.why-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-top: 3rem;
+}
+@media (max-width: 600px) { .why-grid { grid-template-columns: 1fr; } }
+.why-card {
+  background: var(--ink3); border: 1px solid var(--w08);
+  border-radius: var(--r2); padding: 1.8rem;
+  transition: border-color 0.3s, transform 0.3s;
+}
+.why-card:hover { border-color: rgba(240,165,0,0.25); transform: translateY(-3px); }
+.why-icon {
+  width: 44px; height: 44px; border-radius: 12px;
+  background: var(--gold-dim); border: 1px solid rgba(240,165,0,0.2);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem; margin-bottom: 1rem;
+}
+.why-card h4 { font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 700; margin-bottom: 0.4rem; }
+.why-card p { font-size: 0.875rem; color: var(--w60); line-height: 1.6; }
+/* VS agency comparison */
+.vs-table {
+  margin-top: 3rem; border-radius: var(--r2); overflow: hidden;
+  border: 1px solid var(--w08);
+}
+.vs-row {
+  display: grid; grid-template-columns: 1.5fr 1fr 1fr;
+  border-bottom: 1px solid var(--w08);
+}
+.vs-row:last-child { border-bottom: none; }
+.vs-row.header { background: var(--ink3); }
+.vs-cell {
+  padding: 1rem 1.2rem; font-size: 0.875rem;
+  display: flex; align-items: center; gap: 8px;
+}
+.vs-cell.head { font-weight: 700; font-size: 0.8rem; color: var(--w40); letter-spacing: 0.05em; text-transform: uppercase; }
+.vs-cell.yes { color: var(--success); }
+.vs-cell.no { color: rgba(239,68,68,0.8); }
+.vs-cell.highlight-col { background: rgba(240,165,0,0.04); }
+.vs-cell.head.highlight-col { background: rgba(240,165,0,0.1); color: var(--gold); }
+
+/* ── TESTIMONIALS ── */
+.testi-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem; margin-top: 3rem;
+}
+.testi-card {
+  background: var(--ink2); border: 1px solid var(--w08);
+  border-radius: var(--r2); padding: 2rem;
+  position: relative; transition: border-color 0.3s;
+}
+.testi-card:hover { border-color: rgba(240,165,0,0.2); }
+.stars-row { display: flex; gap: 3px; margin-bottom: 1rem; }
+.star { color: var(--gold); font-size: 0.9rem; }
+blockquote {
+  font-size: 0.95rem; color: rgba(255,255,255,0.75);
+  line-height: 1.75; font-style: italic; margin-bottom: 1.5rem;
+  font-weight: 300;
+}
+.testi-author { display: flex; align-items: center; gap: 12px; }
+.t-avatar {
+  width: 42px; height: 42px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold), #c47d00);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Syne', sans-serif; font-weight: 800; font-size: 0.9rem;
+  color: var(--ink); flex-shrink: 0;
+}
+.t-name { font-weight: 600; font-size: 0.9rem; }
+.t-role { font-size: 0.78rem; color: var(--w40); }
+.testi-tag {
+  position: absolute; top: 1.5rem; right: 1.5rem;
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em;
+  padding: 0.2rem 0.6rem; border-radius: 12px;
+}
+.testi-tag.g { background: rgba(66,133,244,0.12); color: #7EB4FF; }
+.testi-tag.m { background: rgba(24,119,242,0.12); color: #7EB4FF; }
+
+/* ── PRICING ── */
+.pricing-section { background: var(--ink2); }
+.pricing-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 1.5rem; max-width: 960px; margin: 3rem auto 0;
+}
+.price-card {
+  background: var(--ink3); border: 1px solid var(--w08);
+  border-radius: var(--r2); padding: 2.5rem;
+  position: relative; transition: transform 0.3s, border-color 0.3s;
+}
+.price-card:hover { transform: translateY(-5px); }
+.price-card.featured {
+  border-color: rgba(240,165,0,0.4);
+  background: linear-gradient(145deg, rgba(240,165,0,0.07) 0%, var(--ink3) 60%);
+}
+.pop-badge {
+  position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+  background: var(--gold); color: var(--ink);
+  font-size: 0.72rem; font-weight: 800; letter-spacing: 0.05em;
+  padding: 0.3rem 1.1rem; border-radius: 20px; white-space: nowrap;
+}
+.price-tier { font-size: 0.75rem; font-weight: 700; color: var(--w40); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.7rem; }
+.price-val {
+  font-family: 'Syne', sans-serif; font-size: 2.8rem; font-weight: 800;
+  line-height: 1; margin-bottom: 0.3rem;
+}
+.price-val sub { font-size: 1rem; font-weight: 400; color: var(--w40); font-family: 'Plus Jakarta Sans', sans-serif; }
+.price-per { font-size: 0.82rem; color: var(--w40); margin-bottom: 1.5rem; }
+.price-features { list-style: none; margin-bottom: 2rem; }
+.price-features li {
+  display: flex; align-items: flex-start; gap: 10px;
+  font-size: 0.875rem; color: rgba(255,255,255,0.7);
+  padding: 0.6rem 0; border-bottom: 1px solid var(--w08);
+}
+.price-features li:last-child { border-bottom: none; }
+.pf-check { color: var(--success); font-size: 0.9rem; flex-shrink: 0; margin-top: 1px; }
+.pf-x { color: rgba(239,68,68,0.6); font-size: 0.9rem; flex-shrink: 0; margin-top: 1px; }
+.price-cta { width: 100%; justify-content: center; }
+.price-note { font-size: 0.75rem; color: var(--w40); text-align: center; margin-top: 1rem; }
+
+/* ── FAQ ── */
+.faq-wrap { max-width: 720px; margin: 3rem auto 0; }
+.faq-item {
+  border-bottom: 1px solid var(--w08); overflow: hidden;
+}
+.faq-q {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 1.4rem 0; cursor: pointer; gap: 1rem;
+  font-weight: 500; font-size: 0.97rem;
+  transition: color 0.2s;
+}
+.faq-q:hover { color: var(--gold); }
+.faq-icon {
+  width: 28px; height: 28px; border-radius: 50%;
+  background: var(--gold-dim); border: 1px solid rgba(240,165,0,0.25);
+  color: var(--gold); display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem; flex-shrink: 0; transition: transform 0.3s, background 0.2s;
+}
+.faq-item.open .faq-icon { transform: rotate(45deg); background: var(--gold); color: var(--ink); }
+.faq-body {
+  font-size: 0.9rem; color: var(--w60); line-height: 1.8;
+  max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.3s;
+}
+.faq-item.open .faq-body { max-height: 300px; padding-bottom: 1.2rem; }
+
+/* ── FINAL CTA ── */
+.final-cta {
+  text-align: center; padding: 9rem 4%;
+  position: relative; overflow: hidden;
+}
+.final-cta::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse 80% 70% at 50% 50%, rgba(240,165,0,0.09) 0%, transparent 70%);
+}
+.cta-big {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: 800; line-height: 1.1; letter-spacing: -0.03em;
+  position: relative; z-index: 1; margin-bottom: 1.2rem;
+}
+.cta-big span { color: var(--gold); }
+
+/* ── CONTACT ── */
+.contact-section { background: var(--ink2); }
+.contact-grid {
+  display: grid; grid-template-columns: 1fr 1.3fr; gap: 4rem;
+  max-width: 1000px; margin: 3rem auto 0;
+}
+@media (max-width: 800px) { .contact-grid { grid-template-columns: 1fr; gap: 2rem; } }
+.contact-left h3 {
+  font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 800; margin-bottom: 0.8rem;
+}
+.contact-left p { font-size: 0.92rem; color: var(--w60); line-height: 1.7; margin-bottom: 2rem; }
+.c-item {
+  display: flex; gap: 14px; align-items: flex-start;
+  padding: 1rem; border-radius: var(--r);
+  background: var(--w08); margin-bottom: 0.8rem;
+  border: 1px solid var(--w08); transition: border-color 0.2s;
+}
+.c-item:hover { border-color: rgba(240,165,0,0.2); }
+.c-icon {
+  width: 38px; height: 38px; border-radius: 9px;
+  background: var(--gold-dim); border: 1px solid rgba(240,165,0,0.2);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem; flex-shrink: 0;
+}
+.c-label { font-size: 0.73rem; color: var(--w40); margin-bottom: 2px; }
+.c-val { font-size: 0.9rem; font-weight: 500; }
+
+/* FORM */
+.form-grid { display: flex; flex-direction: column; gap: 1rem; }
+.fg { display: flex; flex-direction: column; gap: 0.4rem; }
+.fg label { font-size: 0.78rem; color: var(--w60); font-weight: 500; }
+.fg input, .fg select, .fg textarea {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--w20); border-radius: var(--r);
+  color: #fff; font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.92rem; padding: 0.85rem 1rem; outline: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+.fg input:focus, .fg select:focus, .fg textarea:focus {
+  border-color: var(--gold); background: rgba(240,165,0,0.04);
+}
+.fg input::placeholder, .fg textarea::placeholder { color: var(--w40); }
+.fg select option { background: var(--ink3); color: #fff; }
+.fg textarea { resize: vertical; min-height: 110px; }
+.form-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+@media (max-width: 480px) { .form-row2 { grid-template-columns: 1fr; } }
+.form-submit {
+  width: 100%; padding: 1rem; border-radius: 50px;
+  background: var(--gold); color: var(--ink);
+  font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 800;
+  border: none; cursor: pointer; letter-spacing: -0.01em;
+  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  margin-top: 0.5rem;
+}
+.form-submit:hover { background: var(--gold2); transform: translateY(-2px); box-shadow: 0 10px 30px var(--gold-glow); }
+.form-privacy { font-size: 0.72rem; color: var(--w40); text-align: center; margin-top: 0.5rem; }
+
+/* ── FOOTER ── */
+footer {
+  background: var(--ink); padding: 3rem 4% 2rem;
+  border-top: 1px solid var(--w08); position: relative; z-index: 1;
+}
+.footer-top {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  flex-wrap: wrap; gap: 2rem; margin-bottom: 2.5rem;
+}
+.footer-brand .logo { font-size: 1.4rem; }
+.footer-brand p { font-size: 0.82rem; color: var(--w40); margin-top: 0.5rem; max-width: 220px; line-height: 1.5; }
+.footer-col h5 { font-size: 0.8rem; font-weight: 700; color: var(--w60); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 1rem; }
+.footer-col a { display: block; color: var(--w40); font-size: 0.85rem; text-decoration: none; margin-bottom: 0.6rem; transition: color 0.2s; }
+.footer-col a:hover { color: var(--gold); }
+.footer-bottom {
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem;
+  padding-top: 1.5rem; border-top: 1px solid var(--w08);
+  font-size: 0.78rem; color: var(--w40);
+}
+.socials { display: flex; gap: 10px; }
+.soc-btn {
+  width: 34px; height: 34px; border-radius: 50%;
+  background: var(--w08); border: 1px solid var(--w20);
+  display: flex; align-items: center; justify-content: center;
+  text-decoration: none; color: var(--w60); font-size: 0.8rem; font-weight: 700;
+  transition: border-color 0.2s, color 0.2s;
+}
+.soc-btn:hover { border-color: var(--gold); color: var(--gold); }
+
+/* ── FLOATING BUTTONS ── */
+.float-wa {
+  position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 500;
+  width: 54px; height: 54px; border-radius: 50%;
+  background: #25D366; display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem; box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+  text-decoration: none; transition: transform 0.2s, box-shadow 0.2s;
+  animation: popIn 0.5s 1.5s ease both;
+}
+.float-wa:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37,211,102,0.5); }
+@keyframes popIn { from { opacity:0; transform: scale(0.3); } to { opacity:1; transform: scale(1); } }
+
+/* ── REVEAL ANIMATIONS ── */
+.rv {
+  opacity: 0; transform: translateY(28px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+.rv.vis { opacity: 1; transform: translateY(0); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .nav-mid { display: none; }
+  .btn-wa { display: none; }
+  nav { padding: 0.8rem 4%; }
+  section { padding: 4rem 5%; }
+  .hero { padding: 8rem 5% 4rem; }
+  .hero h1 { font-size: 2.8rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- AUDIT BAR -->
+<div class="audit-bar" id="auditBar">
+  🎯 Limited slots open — Get your <strong>FREE ad account audit</strong> this week
+  <a href="#contact">Claim Now</a>
+  <button class="bar-close" onclick="document.getElementById('auditBar').remove(); document.querySelector('nav').style.top='0'">×</button>
+</div>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a href="#" class="logo">Digital <em>Dhanush</em></a>
+  <ul class="nav-mid">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#industries">Industries</a></li>
+    <li><a href="#results">Results</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="https://wa.me/919994245778" class="btn-wa" target="_blank">
+      <span>●</span> WhatsApp
+    </a>
+    <a href="#contact" class="btn-gold">Free Audit →</a>
+  </div>
+</nav>
+
+<!-- ════════════════ HERO ════════════════ -->
+<section class="hero" id="home">
+  <div class="hero-orb orb1"></div>
+  <div class="hero-orb orb2"></div>
+  <div class="hero-orb orb3"></div>
+
+  <div class="hero-eyebrow rv">
+    <span class="live-dot"></span>
+    Taking new clients — Coimbatore & Pan-India
+  </div>
+
+  <h1 class="rv">
+    Stop Burning<br>
+    <span class="h1-line2">Ad Budget.</span><br>
+    Start Scaling.
+  </h1>
+
+  <p class="hero-sub rv">
+    I'm <strong>Dhanush</strong> — a freelance <strong>Google Ads & Meta Ads specialist</strong> who turns wasted spend into real revenue. No agency markup. No junior staff. Just <strong>direct, expert-level management</strong> that actually moves the needle.
+  </p>
+
+  <div class="hero-ctas rv">
+    <a href="#contact" class="btn-lg primary">Get Free Audit <span>→</span></a>
+    <a href="#calculator" class="btn-lg ghost">Calculate My ROI ↓</a>
+  </div>
+
+  <div class="hero-trust rv">
+    <div class="trust-avatars">
+      <span>RK</span><span>PM</span><span>AV</span><span>SK</span><span>+</span>
+    </div>
+    <div class="trust-text"><strong>40+ businesses</strong> trust Digital Dhanush</div>
+    <div class="trust-sep"></div>
+    <div class="trust-badge"><span class="icon">⭐</span> 4.9/5 avg. client rating</div>
+    <div class="trust-sep"></div>
+    <div class="trust-badge"><span class="icon">🇮🇳</span> Based in Coimbatore</div>
+  </div>
+</section>
+
+<!-- PLATFORMS STRIP -->
+<div class="platforms-strip rv">
+  <div class="platform-logo">
+    <div class="plat-icon plat-g" style="padding:3px"><svg width="22" height="22" viewBox="0 0 48 48"><path fill="#4285F4" d="M44.5 20H24v8.5h11.8C34.7 33.9 30.1 37 24 37c-7.2 0-13-5.8-13-13s5.8-13 13-13c3.1 0 5.9 1.1 8.1 2.9l6.4-6.4C34.6 4.1 29.6 2 24 2 11.8 2 2 11.8 2 24s9.8 22 22 22c11 0 21-8 21-22 0-1.3-.2-2.7-.5-4z"/></svg></div>
+    Google Ads
+  </div>
+  <div class="platform-logo">
+    <div class="plat-icon plat-m" style="padding:3px"><svg width="22" height="22" viewBox="0 0 48 48"><path fill="#fff" d="M24 4C12.95 4 4 12.95 4 24c0 9.94 7.26 18.18 16.78 19.72V29.69h-5.05V24h5.05v-4.38c0-4.99 2.97-7.75 7.52-7.75 2.18 0 4.46.39 4.46.39v4.9h-2.51c-2.47 0-3.24 1.53-3.24 3.1V24h5.52l-.88 5.69h-4.64v14.03C36.74 42.18 44 33.94 44 24c0-11.05-8.95-20-20-20z"/></svg></div>
+    Meta Ads
+  </div>
+  <div class="platform-logo">
+    <div class="plat-icon plat-ga">📊</div>
+    Google Analytics 4
+  </div>
+  <div class="platform-logo">
+    <div class="plat-icon" style="background:#4285F4;font-size:0.7rem;color:#fff;font-weight:800;">GTM</div>
+    Tag Manager
+  </div>
+  <div class="cert-badge">✓ Google Certified Partner</div>
+</div>
+
+<!-- ════════════════ ROI CALCULATOR ════════════════ -->
+<section class="calc-section" id="calculator">
+  <div class="tag rv">Free Tool</div>
+  <h2 class="section-h rv">How Much Could You Be Making?</h2>
+  <p class="section-sub rv">Most businesses waste 30–60% of their ad budget. See what optimized campaigns could look like for you.</p>
+
+  <div class="calc-wrapper rv">
+    <div class="calc-header">
+      <div>
+        <h3>📈 ROI Potential Calculator</h3>
+        <p>Adjust the sliders to see your potential returns with optimised ads</p>
+      </div>
+    </div>
+    <div class="calc-body">
+      <div class="calc-inputs">
+        <div class="input-group">
+          <label>Monthly Ad Budget <span id="budgetVal">₹50,000</span></label>
+          <input type="range" class="slider" id="budget" min="10000" max="500000" step="5000" value="50000" oninput="calcROI()">
+        </div>
+        <div class="input-group">
+          <label>Current ROAS (if running ads) <span id="roasVal">1.5x</span></label>
+          <input type="range" class="slider" id="roas" min="1" max="5" step="0.1" value="1.5" oninput="calcROI()">
+        </div>
+        <div class="input-group">
+          <label>Average Order / Lead Value <span id="aovVal">₹5,000</span></label>
+          <input type="range" class="slider" id="aov" min="500" max="100000" step="500" value="5000" oninput="calcROI()">
+        </div>
+        <div class="input-group">
+          <label>Industry <span id="indVal">E-commerce</span></label>
+          <input type="range" class="slider" id="industry_mult" min="1" max="4" step="1" value="2" oninput="calcROI()">
+        </div>
+      </div>
+      <div class="calc-results">
+        <div class="result-row">
+          <span class="result-label">Current Monthly Revenue</span>
+          <span class="result-val" id="r-current">₹75,000</span>
+        </div>
+        <div class="result-row">
+          <span class="result-label">Optimised ROAS (projected)</span>
+          <span class="result-val" id="r-optRoas" style="color: var(--gold)">3.2x</span>
+        </div>
+        <div class="result-row">
+          <span class="result-label">Projected Monthly Revenue</span>
+          <span class="result-val highlight" id="r-projected">₹1,60,000</span>
+        </div>
+        <div class="result-row">
+          <span class="result-label">Monthly Revenue Uplift</span>
+          <span class="result-val green" id="r-uplift">+₹85,000</span>
+        </div>
+        <div class="result-row">
+          <span class="result-label">Est. Wasted Spend (saved)</span>
+          <span class="result-val green" id="r-waste">₹17,500/mo</span>
+        </div>
+        <div class="result-row">
+          <span class="result-label">Payback on Management Fee</span>
+          <span class="result-val" id="r-payback">8 days</span>
+        </div>
+        <p class="calc-note">* Estimates based on avg. results across 40+ campaigns. Actual results vary by industry and budget. Book a call for a precise forecast.</p>
+        <a href="#contact" class="btn-gold" style="display:inline-flex;margin-top:1rem;width:100%;justify-content:center;">Get My Personalised Forecast →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════ SERVICES ════════════════ -->
+<section id="services">
+  <div class="tag rv">Services</div>
+  <h2 class="section-h rv">Two Platforms. One Expert.<br>Zero Guesswork.</h2>
+  <p class="section-sub rv">Deep specialisation in Google & Meta — the two platforms that drive 80% of online business growth in India.</p>
+
+  <div class="services-grid">
+    <div class="svc-card google-card rv">
+      <div class="svc-platform g">🔵 Google Ads</div>
+      <h3>Capture Intent.<br>Convert Searchers.</h3>
+      <p>People searching for your product are your hottest leads. Google Ads puts you in front of them at the exact moment they're ready to buy — I make sure every rupee earns its place.</p>
+      <ul class="svc-list">
+        <li><span class="tick">✓</span>Search, Display, Shopping & PMax Campaigns</li>
+        <li><span class="tick">✓</span>Keyword Strategy + Aggressive Negative Keywords</li>
+        <li><span class="tick">✓</span>Conversion-Focused Ad Copy Writing</li>
+        <li><span class="tick">✓</span>GA4 + GTM + Conversion Tracking Setup</li>
+        <li><span class="tick">✓</span>Quality Score Optimisation & Bid Strategy</li>
+        <li><span class="tick">✓</span>Weekly Optimisation + Monthly Reports</li>
+      </ul>
+      <div class="ad-preview">
+        <div class="ad-preview-header">
+          <span class="ad-dot r"></span><span class="ad-dot y"></span><span class="ad-dot g"></span>
+          google.com — search preview
+        </div>
+        <div class="ad-content">
+          <div class="ad-label s">Sponsored</div>
+          <div class="ad-title">Your Business Name | Best [Service] in City</div>
+          <div class="ad-url">yourbusiness.com › services</div>
+          <div class="ad-desc">Get results fast. Trusted by 100+ clients. Free consultation today. Book now and save 20%.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="svc-card meta-card rv">
+      <div class="svc-platform m">📘 Meta Ads</div>
+      <h3>Create Demand.<br>Own the Feed.</h3>
+      <p>Not everyone is searching — but everyone scrolls. Meta Ads lets you plant the seed, build desire, and retarget warm audiences until they convert. I build funnels that do exactly that.</p>
+      <ul class="svc-list">
+        <li><span class="tick">✓</span>Facebook & Instagram Campaign Management</li>
+        <li><span class="tick">✓</span>Audience Research + Custom & Lookalike Audiences</li>
+        <li><span class="tick">✓</span>Full-Funnel Retargeting Strategy</li>
+        <li><span class="tick">✓</span>Meta Pixel + CAPI + Event Tracking Setup</li>
+        <li><span class="tick">✓</span>Creative Direction & Ad Copy Writing</li>
+        <li><span class="tick">✓</span>A/B Testing Framework + Scaling Playbook</li>
+      </ul>
+      <div class="meta-ad-prev">
+        <div class="meta-ad-top">
+          <div class="meta-avatar">DD</div>
+          <div>
+            <div class="meta-ad-name">Your Business Page</div>
+            <div class="meta-ad-spon">Sponsored · 🌐</div>
+          </div>
+        </div>
+        <div class="meta-ad-img">Your Product / Service Visual Here 📸</div>
+        <div style="font-size:0.8rem;color:rgba(255,255,255,0.6);margin-bottom:0.5rem;">Headline that stops the scroll. Offer that compels action.</div>
+        <button class="meta-ad-cta">Learn More</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════ INDUSTRY SELECTOR ════════════════ -->
+<section class="industry-section" id="industries">
+  <div class="tag rv">Industry Results</div>
+  <h2 class="section-h rv">I've Worked Across Your Industry</h2>
+  <p class="section-sub rv">Different industries, different buyer journeys — but same commitment to results. Select yours below.</p>
+
+  <div class="industry-tabs rv" id="indTabs">
+    <button class="ind-tab active" onclick="setIndustry(this, 0)">Real Estate</button>
+    <button class="ind-tab" onclick="setIndustry(this, 1)">Education</button>
+    <button class="ind-tab" onclick="setIndustry(this, 2)">E-commerce</button>
+    <button class="ind-tab" onclick="setIndustry(this, 3)">Healthcare</button>
+    <button class="ind-tab" onclick="setIndustry(this, 4)">Local Services</button>
+    <button class="ind-tab" onclick="setIndustry(this, 5)">Finance</button>
+  </div>
+
+  <div class="industry-content rv" id="indContent"></div>
+</section>
+
+<!-- ════════════════ NUMBERS ════════════════ -->
+<section class="numbers-section" id="results">
+  <div style="text-align:center">
+    <div class="tag rv" style="display:inline-block">Proven Results</div>
+    <h2 class="section-h rv">Numbers That Don't Lie</h2>
+    <p class="section-sub rv" style="margin:0 auto">Every figure is from real campaigns — not projected, not average industry stats.</p>
+  </div>
+  <div class="numbers-grid rv">
+    <div class="num-card">
+      <span class="counter" data-target="40" data-suffix="+">0</span>
+      <p>Campaigns<br>Successfully Run</p>
+    </div>
+    <div class="num-card">
+      <span class="counter" data-target="3.5" data-suffix="x" data-dec="1">0</span>
+      <p>Average ROAS<br>Delivered</p>
+    </div>
+    <div class="num-card">
+      <span class="counter" data-prefix="₹" data-target="2" data-suffix="Cr+">₹0</span>
+      <p>Total Ad Spend<br>Managed</p>
+    </div>
+    <div class="num-card">
+      <span class="counter" data-target="40" data-suffix="%">0</span>
+      <p>Average CPL<br>Reduction</p>
+    </div>
+    <div class="num-card">
+      <span class="counter" data-target="98" data-suffix="%">0</span>
+      <p>Client<br>Satisfaction Rate</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════ PROCESS ════════════════ -->
+<section id="process">
+  <div class="tag rv">My Process</div>
+  <h2 class="section-h rv">From "Hello" to High-Converting<br>Campaigns in 5 Steps</h2>
+  <p class="section-sub rv">Transparent from day one — you always know what's happening, why, and what's next.</p>
+
+  <div class="process-grid rv">
+    <div class="proc-step">
+      <div class="step-ring">01</div>
+      <h4>Free Discovery</h4>
+      <p>30-min call to understand your business, goals, and current ad situation.</p>
+    </div>
+    <div class="proc-step">
+      <div class="step-ring">02</div>
+      <h4>Account Audit</h4>
+      <p>Deep-dive into your existing campaigns — or fresh market research if starting new.</p>
+    </div>
+    <div class="proc-step">
+      <div class="step-ring">03</div>
+      <h4>Strategy & Build</h4>
+      <p>Full campaign setup: structure, keywords, copy, audiences — approved by you.</p>
+    </div>
+    <div class="proc-step">
+      <div class="step-ring">04</div>
+      <h4>Launch & Monitor</h4>
+      <p>Campaigns go live. Daily monitoring, fast reaction to data signals.</p>
+    </div>
+    <div class="proc-step">
+      <div class="step-ring">05</div>
+      <h4>Report & Scale</h4>
+      <p>Monthly plain-English report + strategy call. Keep what works, cut what doesn't.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════ WHY ME ════════════════ -->
+<section class="why-section" id="why">
+  <div class="tag rv">Why Digital Dhanush</div>
+  <h2 class="section-h rv">What You Get That Agencies Never Will</h2>
+  <p class="section-sub rv">Agencies charge 3× more and give you 1/3 the attention. Here's what being a specialist freelancer means for you.</p>
+
+  <div class="why-grid">
+    <div class="why-card rv">
+      <div class="why-icon">🎯</div>
+      <h4>Direct Expert Access</h4>
+      <p>You're talking to the person actually managing your campaigns — not a salesperson who briefs a junior. Every message gets a same-day response.</p>
+    </div>
+    <div class="why-card rv">
+      <div class="why-icon">📊</div>
+      <h4>Data-First Decisions</h4>
+      <p>No gut-feel spending. Every budget allocation, bid, and creative decision is backed by live campaign data and tested hypotheses.</p>
+    </div>
+    <div class="why-card rv">
+      <div class="why-icon">⚡</div>
+      <h4>Speed That Agencies Can't Match</h4>
+      <p>Campaigns built in 3–5 days. Urgent changes same day. No approval chains, no team meetings, no delays.</p>
+    </div>
+    <div class="why-card rv">
+      <div class="why-icon">🔒</div>
+      <h4>You Own Everything</h4>
+      <p>Your ad accounts, your data, your creatives — always in your name. Full access always. Zero platform dependency on me.</p>
+    </div>
+    <div class="why-card rv">
+      <div class="why-icon">📋</div>
+      <h4>No Lock-In Contracts</h4>
+      <p>Month-to-month. 30-day exit notice. I want you to stay because results keep you here — not because a contract traps you.</p>
+    </div>
+    <div class="why-card rv">
+      <div class="why-icon">🌐</div>
+      <h4>India-Native Expertise</h4>
+      <p>Deep understanding of Indian consumer psychology, regional targeting, Hindi/Tamil copy, and INR budget optimisation.</p>
+    </div>
+  </div>
+
+  <div class="vs-table rv" style="margin-top: 3.5rem">
+    <div class="vs-row">
+      <div class="vs-cell head">Feature</div>
+      <div class="vs-cell head highlight-col">✦ Digital Dhanush</div>
+      <div class="vs-cell head">Big Agency</div>
+    </div>
+    <div class="vs-row">
+      <div class="vs-cell">Direct expert access</div>
+      <div class="vs-cell yes highlight-col">✓ Always</div>
+      <div class="vs-cell no">✕ Account manager relay</div>
+    </div>
+    <div class="vs-row">
+      <div class="vs-cell">Campaign response time</div>
+      <div class="vs-cell yes highlight-col">✓ Same day</div>
+      <div class="vs-cell no">✕ 3–5 business days</div>
+    </div>
+    <div class="vs-row">
+      <div class="vs-cell">Contract lock-in</div>
+      <div class="vs-cell yes highlight-col">✓ Monthly only</div>
+      <div class="vs-cell no">✕ 6–12 month min</div>
+    </div>
+    <div class="vs-row">
+      <div class="vs-cell">Transparent pricing</div>
+      <div class="vs-cell yes highlight-col">✓ Fixed flat fee</div>
+      <div class="vs-cell no">✕ % of spend + hidden costs</div>
+    </div>
+    <div class="vs-row">
+      <div class="vs-cell">Account ownership</div>
+      <div class="vs-cell yes highlight-col">✓ Always yours</div>
+      <div class="vs-cell no">✕ Often retained by agency</div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════ TESTIMONIALS ════════════════ -->
+<section id="testimonials">
+  <div class="tag rv">Client Stories</div>
+  <h2 class="section-h rv">Real Results. Real People.</h2>
+  <p class="section-sub rv">I let the numbers — and my clients — do the talking.</p>
+
+  <div class="testi-grid">
+    <div class="testi-card rv">
+      <span class="testi-tag g">Google Ads</span>
+      <div class="stars-row"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+      <blockquote>"Dhanush cut our cost-per-lead from ₹450 to ₹180 in just 6 weeks. The Google campaigns he restructured are the best we've ever run. Our sales team can't keep up with the inquiries."</blockquote>
+      <div class="testi-author">
+        <div class="t-avatar">RK</div>
+        <div>
+          <div class="t-name">Rajesh Kumar</div>
+          <div class="t-role">Owner, RK Real Estate · Chennai</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card rv">
+      <span class="testi-tag m">Meta Ads</span>
+      <div class="stars-row"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+      <blockquote>"ROAS went from 1.2x to 4.1x after Dhanush rebuilt our Meta funnel from scratch. He explains everything clearly, is always available, and actually cares about the numbers."</blockquote>
+      <div class="testi-author">
+        <div class="t-avatar">PM</div>
+        <div>
+          <div class="t-name">Priya Menon</div>
+          <div class="t-role">Founder, Bloom Beauty · Bangalore</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card rv">
+      <span class="testi-tag g">Google + Meta</span>
+      <div class="stars-row"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+      <blockquote>"I tried two agencies before Dhanush. Neither came close. My admissions doubled in 2 months. He's transparent, fast, and genuinely invested — not just collecting a fee."</blockquote>
+      <div class="testi-author">
+        <div class="t-avatar">AV</div>
+        <div>
+          <div class="t-name">Arjun Varma</div>
+          <div class="t-role">Director, EduSpark Institute · Coimbatore</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════ PRICING ════════════════ -->
+<section class="pricing-section" id="pricing">
+  <div style="text-align:center">
+    <div class="tag rv" style="display:inline-block">Pricing</div>
+    <h2 class="section-h rv">Simple. Honest. No Surprises.</h2>
+    <p class="section-sub rv" style="margin: 0 auto 0">Month-to-month. Cancel anytime. All fees flat — no percentage-of-spend markup.</p>
+  </div>
+  <div class="pricing-grid">
+    <div class="price-card rv">
+      <div class="price-tier">Starter</div>
+      <div class="price-val">₹15,000<sub>/mo</sub></div>
+      <div class="price-per">Best for businesses just starting paid ads</div>
+      <ul class="price-features">
+        <li><span class="pf-check">✓</span> 1 Platform (Google OR Meta)</li>
+        <li><span class="pf-check">✓</span> Up to ₹50,000 ad budget</li>
+        <li><span class="pf-check">✓</span> Campaign Setup & Management</li>
+        <li><span class="pf-check">✓</span> Conversion Tracking Setup</li>
+        <li><span class="pf-check">✓</span> Monthly Performance Report</li>
+        <li><span class="pf-check">✓</span> WhatsApp Support</li>
+        <li><span class="pf-x">✗</span> A/B Testing</li>
+        <li><span class="pf-x">✗</span> Bi-weekly Strategy Calls</li>
+      </ul>
+      <a href="#contact" class="btn-gold price-cta btn-lg">Get Started →</a>
+      <p class="price-note">No setup fee. First month risk-free.</p>
+    </div>
+
+    <div class="price-card featured rv">
+      <div class="pop-badge">MOST POPULAR</div>
+      <div class="price-tier">Growth</div>
+      <div class="price-val">₹28,000<sub>/mo</sub></div>
+      <div class="price-per">For businesses serious about scaling revenue</div>
+      <ul class="price-features">
+        <li><span class="pf-check">✓</span> Both Google + Meta Ads</li>
+        <li><span class="pf-check">✓</span> Up to ₹2,00,000 ad budget</li>
+        <li><span class="pf-check">✓</span> Full-Funnel Campaign Strategy</li>
+        <li><span class="pf-check">✓</span> A/B Testing Framework</li>
+        <li><span class="pf-check">✓</span> Audience + Retargeting Funnels</li>
+        <li><span class="pf-check">✓</span> Bi-weekly Reports + Strategy Call</li>
+        <li><span class="pf-check">✓</span> Priority WhatsApp + Call Access</li>
+        <li><span class="pf-check">✓</span> Creative Direction Included</li>
+      </ul>
+      <a href="#contact" class="btn-gold price-cta btn-lg">Get Started →</a>
+      <p class="price-note">Most clients see payback within 2 weeks.</p>
+    </div>
+
+    <div class="price-card rv">
+      <div class="price-tier">Scale</div>
+      <div class="price-val" style="font-size:2rem">Custom</div>
+      <div class="price-per">High-spend brands & eCommerce</div>
+      <ul class="price-features">
+        <li><span class="pf-check">✓</span> Google + Meta + Strategy Layer</li>
+        <li><span class="pf-check">✓</span> ₹2L+ monthly budgets</li>
+        <li><span class="pf-check">✓</span> Dedicated Account Management</li>
+        <li><span class="pf-check">✓</span> Weekly Reports + Calls</li>
+        <li><span class="pf-check">✓</span> Advanced Audience Strategy</li>
+        <li><span class="pf-check">✓</span> Creative Brief + Direction</li>
+        <li><span class="pf-check">✓</span> Competitor Intelligence</li>
+        <li><span class="pf-check">✓</span> 24/7 Priority Access</li>
+      </ul>
+      <a href="#contact" class="btn-gold price-cta btn-lg" style="background:transparent;border:1px solid rgba(240,165,0,0.4);color:var(--gold);">Let's Talk →</a>
+      <p class="price-note">Custom pricing based on scope & budget.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════ FAQ ════════════════ -->
+<section id="faq" style="background: var(--ink2)">
+  <div class="tag rv">FAQ</div>
+  <h2 class="section-h rv">Questions? I Have Straight Answers.</h2>
+  <div class="faq-wrap">
+    <div class="faq-item open rv">
+      <div class="faq-q" onclick="toggleFaq(this)">How quickly will I see results from my ads?<div class="faq-icon">+</div></div>
+      <div class="faq-body">Traffic and leads typically start flowing within the first week. Meaningful cost optimisation and ROAS improvement usually happens in 4–8 weeks as the campaigns gather data. I'll set clear, honest expectations in our first call — no inflated promises.</div>
+    </div>
+    <div class="faq-item rv">
+      <div class="faq-q" onclick="toggleFaq(this)">What's the minimum ad budget I need?<div class="faq-icon">+</div></div>
+      <div class="faq-body">I recommend a minimum of ₹15,000/month in ad spend to gather enough data for proper optimisation. Smaller budgets can work but limit your testing speed. We'll discuss what makes sense for your industry and goals on our discovery call.</div>
+    </div>
+    <div class="faq-item rv">
+      <div class="faq-q" onclick="toggleFaq(this)">Will I have full access to my ad accounts?<div class="faq-icon">+</div></div>
+      <div class="faq-body">Always. Your accounts are set up under your ownership — Google Ads under your Gmail, Meta under your Business Manager. I work inside your accounts, never my own. You can see everything, in real time, always. This is non-negotiable.</div>
+    </div>
+    <div class="faq-item rv">
+      <div class="faq-q" onclick="toggleFaq(this)">Do I need to provide ad creatives?<div class="faq-icon">+</div></div>
+      <div class="faq-body">No. I write all ad copy for both platforms. For Meta Ads visuals, I provide a detailed creative brief with direction on what to shoot or design — or I can work with whatever you already have. For Google Ads, I handle everything.</div>
+    </div>
+    <div class="faq-item rv">
+      <div class="faq-q" onclick="toggleFaq(this)">What if my campaigns don't perform?<div class="faq-icon">+</div></div>
+      <div class="faq-body">Transparent communication comes first — I'll flag underperformance immediately and present a clear plan to fix it. If after 60 days we genuinely haven't moved the needle, I'll refund one month's management fee. I stand behind my work.</div>
+    </div>
+    <div class="faq-item rv">
+      <div class="faq-q" onclick="toggleFaq(this)">Can I cancel anytime?<div class="faq-icon">+</div></div>
+      <div class="faq-body">Yes — 30-day notice to cancel, no penalties, no pressure. I work on trust and results, not contracts that trap you. Every client stays because they choose to — and I intend to keep earning that choice every month.</div>
+    </div>
+    <div class="faq-item rv">
+      <div class="faq-q" onclick="toggleFaq(this)">Do you work with businesses outside Coimbatore?<div class="faq-icon">+</div></div>
+      <div class="faq-body">Absolutely. I work with clients across India and internationally. Everything runs remotely via WhatsApp, email, and video calls. My client base spans Tamil Nadu, Karnataka, Maharashtra, Delhi, and beyond.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════ FINAL CTA ════════════════ -->
+<section class="final-cta">
+  <div class="tag rv" style="display:inline-block">Free Audit</div>
+  <h2 class="cta-big rv">Is Your Ad Spend<br><span>Working Hard Enough?</span></h2>
+  <p class="rv" style="color: var(--w60); max-width: 480px; margin: 1rem auto 2.5rem; font-size: 1.05rem; line-height: 1.7; position: relative; z-index:1;">I'll review your current campaigns for free — and show you exactly where money is being wasted and how much more you could be making.</p>
+  <a href="#contact" class="btn-lg primary rv" style="position:relative;z-index:1;font-size:1.05rem;">
+    Get My Free Audit → No Commitment
+  </a>
+</section>
+
+<!-- ════════════════ CONTACT ════════════════ -->
+<section class="contact-section" id="contact">
+  <div class="contact-grid">
+    <div class="contact-left rv">
+      <div class="tag">Get In Touch</div>
+      <h3>Let's Talk About<br>Your Growth</h3>
+      <p>Ready to stop wasting ad budget and start scaling? Fill in the form — I reply within a few hours. Or reach out directly below.</p>
+      <div class="c-item">
+        <div class="c-icon">📧</div>
+        <div><div class="c-label">Email</div><div class="c-val">hello@digitaldhanush.com</div></div>
+      </div>
+      <div class="c-item">
+        <div class="c-icon">💬</div>
+        <div><div class="c-label">WhatsApp (fastest)</div><div class="c-val">+91 9994245778</div></div>
+      </div>
+      <div class="c-item">
+        <div class="c-icon">📍</div>
+        <div><div class="c-label">Based In</div><div class="c-val">Coimbatore, Tamil Nadu · Works Pan-India</div></div>
+      </div>
+      <div class="c-item">
+        <div class="c-icon">🕐</div>
+        <div><div class="c-label">Response Time</div><div class="c-val">Usually within 2–3 hours on working days</div></div>
+      </div>
+    </div>
+
+    <div class="rv">
+      <div class="form-grid" id="contactForm">
+        <div class="form-row2">
+          <div class="fg"><label>Your Name *</label><input type="text" id="f-name" placeholder="Raj Kumar" required></div>
+          <div class="fg"><label>WhatsApp Number *</label><input type="tel" id="f-phone" placeholder="+91 9994245778" required></div>
+        </div>
+        <div class="fg"><label>Email Address *</label><input type="email" id="f-email" placeholder="raj@business.com" required></div>
+        <div class="fg"><label>Business Name & Type</label><input type="text" id="f-biz" placeholder="e.g. RK Real Estate — Property Sales"></div>
+        <div class="form-row2">
+          <div class="fg">
+            <label>I Need Help With</label>
+            <select id="f-service">
+              <option>Google Ads Management</option>
+              <option>Meta Ads Management</option>
+              <option>Both Google + Meta</option>
+              <option>Free Audit First</option>
+              <option>Not sure — let's chat</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label>Monthly Ad Budget</label>
+            <select id="f-budget">
+              <option>Under ₹15,000</option>
+              <option>₹15,000 – ₹50,000</option>
+              <option>₹50,000 – ₹2,00,000</option>
+              <option>₹2,00,000+</option>
+            </select>
+          </div>
+        </div>
+        <div class="fg">
+          <label>What's your biggest challenge right now? (optional)</label>
+          <textarea id="f-msg" placeholder="e.g. 'I'm spending ₹30k/month on Google Ads but barely getting any calls. My competitors seem to be everywhere but I'm not showing up.'"></textarea>
+        </div>
+        <button class="form-submit" id="submitBtn" onclick="submitForm()">
+          <span id="submitText">Send Message — Let's Grow Together 🚀</span>
+        </button>
+        <p class="form-privacy">🔒 Your data stays private. No spam, ever. I'll reply within a few hours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════ FOOTER ════════════════ -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="#" class="logo">Digital <em>Dhanush</em></a>
+      <p>Freelance Google Ads & Meta Ads specialist. Coimbatore, Tamil Nadu.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Services</h5>
+      <a href="#services">Google Ads</a>
+      <a href="#services">Meta Ads</a>
+      <a href="#calculator">ROI Calculator</a>
+    </div>
+    <div class="footer-col">
+      <h5>Company</h5>
+      <a href="#results">Results</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h5>Connect</h5>
+      <a href="#">LinkedIn</a>
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="https://wa.me/919994245778">WhatsApp</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Digital Dhanush. All rights reserved.</span>
+    <div class="socials">
+      <a href="#" class="soc-btn">in</a>
+      <a href="#" class="soc-btn">ig</a>
+      <a href="#" class="soc-btn">fb</a>
+    </div>
+    <span>Google Ads & Meta Ads Expert · Coimbatore</span>
+  </div>
+</footer>
+
+<!-- FLOATING WA -->
+<a href="https://wa.me/919994245778" class="float-wa" target="_blank" title="Chat on WhatsApp">💬</a>
+
+<!-- ════════════════ SCRIPTS ════════════════ -->
+<script>
+// ── AUDIT BAR + NAV ──
+const nav = document.getElementById('mainNav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// ── REVEAL ON SCROLL ──
+const rvEls = document.querySelectorAll('.rv');
+const rvObs = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('vis'), i * 60);
+      rvObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.08 });
+rvEls.forEach(el => rvObs.observe(el));
+
+// ── ANIMATED COUNTERS ──
+const counters = document.querySelectorAll('.counter');
+const cObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      animateCounter(e.target);
+      cObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.5 });
+counters.forEach(c => cObs.observe(c));
+
+function animateCounter(el) {
+  const target = parseFloat(el.dataset.target);
+  const suffix = el.dataset.suffix || '';
+  const prefix = el.dataset.prefix || '';
+  const dec = parseInt(el.dataset.dec || 0);
+  const dur = 1800;
+  const start = performance.now();
+  function update(now) {
+    const p = Math.min((now - start) / dur, 1);
+    const ease = 1 - Math.pow(1 - p, 3);
+    const val = target * ease;
+    el.textContent = prefix + (dec ? val.toFixed(dec) : Math.round(val)) + suffix;
+    if (p < 1) requestAnimationFrame(update);
+  }
+  requestAnimationFrame(update);
+}
+
+// ── ROI CALCULATOR ──
+const indLabels = ['Real Estate', 'Education', 'E-commerce', 'Healthcare', 'Local Services', 'Finance'];
+function fmt(n) {
+  if (n >= 10000000) return '₹' + (n/10000000).toFixed(1) + 'Cr';
+  if (n >= 100000) return '₹' + (n/100000).toFixed(1) + 'L';
+  if (n >= 1000) return '₹' + (n/1000).toFixed(0) + 'K';
+  return '₹' + Math.round(n);
+}
+function calcROI() {
+  const budget = parseInt(document.getElementById('budget').value);
+  const roas = parseFloat(document.getElementById('roas').value);
+  const aov = parseInt(document.getElementById('aov').value);
+  const indMult = parseInt(document.getElementById('industry_mult').value);
+
+  document.getElementById('budgetVal').textContent = fmt(budget);
+  document.getElementById('roasVal').textContent = roas.toFixed(1) + 'x';
+  document.getElementById('aovVal').textContent = fmt(aov);
+  document.getElementById('indVal').textContent = indLabels[indMult - 1] || 'E-commerce';
+
+  const sl = document.getElementById('budget');
+  const pct = ((budget - sl.min) / (sl.max - sl.min)) * 100;
+  sl.style.background = `linear-gradient(to right, var(--gold) 0%, var(--gold) ${pct}%, rgba(255,255,255,0.1) ${pct}%)`;
+
+  const roasSl = document.getElementById('roas');
+  const pct2 = ((roas - roasSl.min) / (roasSl.max - roasSl.min)) * 100;
+  roasSl.style.background = `linear-gradient(to right, var(--gold) 0%, var(--gold) ${pct2}%, rgba(255,255,255,0.1) ${pct2}%)`;
+
+  const currentRev = budget * roas;
+  const optRoas = Math.min(roas * 1.8 + 0.5, 7);
+  const projRev = budget * optRoas;
+  const uplift = projRev - currentRev;
+  const wastedSave = budget * 0.32;
+  const payback = Math.round(28000 / (uplift / 30));
+
+  document.getElementById('r-current').textContent = fmt(currentRev);
+  document.getElementById('r-optRoas').textContent = optRoas.toFixed(1) + 'x';
+  document.getElementById('r-projected').textContent = fmt(projRev);
+  document.getElementById('r-uplift').textContent = '+' + fmt(uplift);
+  document.getElementById('r-waste').textContent = fmt(wastedSave) + '/mo';
+  document.getElementById('r-payback').textContent = payback + ' days';
+}
+calcROI();
+
+// ── INDUSTRY SELECTOR ──
+const industries = [
+  { name: 'Real Estate', m1: '₹180', m2: '3.8x', m3: '65%', story: '"Dhanush cut our cost-per-lead from ₹450 to ₹180 in 6 weeks. The inquiry volume went from 8/month to 45/month. Our sales team can\'t keep up." — RK Real Estate, Chennai' },
+  { name: 'Education', m1: '₹120', m2: '4.2x', m3: '55%', story: '"Admissions doubled in 2 months. Google Search campaigns targeting parents + Meta retargeting to interested students = a funnel that just works." — EduSpark Institute, Coimbatore' },
+  { name: 'E-commerce', m1: '4.1x', m2: '₹210', m3: '40%', story: '"ROAS jumped from 1.2x to 4.1x after rebuilding our entire Meta funnel. Dhanush introduced Advantage+ shopping campaigns we\'d never tried." — Bloom Beauty, Bangalore' },
+  { name: 'Healthcare', m1: '₹95', m2: '5.2x', m3: '60%', story: '"We were spending ₹40k/month with nothing to show. New campaigns targeting specific symptoms + local area = 62 patient inquiries in Month 1." — City Dental Clinic, Coimbatore' },
+  { name: 'Local Services', m1: '₹75', m2: '6.1x', m3: '70%', story: '"From 3 job enquiries/month to 28. Hyperlocal Google Ads with a tight 15km radius — every lead is someone who can actually become a customer." — HomeFix Services, Tamil Nadu' },
+  { name: 'Finance', m1: '₹250', m2: '3.5x', m3: '45%', story: '"Compliance-first ad copy with high-intent keyword targeting. We now get 35 qualified leads/month for loan products at ₹250 CPL vs ₹800 before." — FinSmart Advisors, Chennai' },
+];
+function setIndustry(el, idx) {
+  document.querySelectorAll('.ind-tab').forEach(t => t.classList.remove('active'));
+  el.classList.add('active');
+  const d = industries[idx];
+  document.getElementById('indContent').innerHTML = `
+    <div class="ind-metric"><div class="num">${d.m1}</div><div class="label">Avg. CPL / ROAS</div></div>
+    <div class="ind-metric"><div class="num">${d.m2}</div><div class="label">Return on Ad Spend</div></div>
+    <div class="ind-metric"><div class="num">${d.m3}</div><div class="label">CPL Reduction</div></div>
+    <div class="ind-story">"${d.story}"</div>
+  `;
+}
+setIndustry(document.querySelector('.ind-tab.active'), 0);
+
+// ── FAQ ──
+function toggleFaq(el) {
+  const item = el.closest('.faq-item');
+  const open = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+  if (!open) item.classList.add('open');
+}
+
+// ── FORM SUBMIT ──
+function submitForm() {
+  const name = document.getElementById('f-name').value.trim();
+  const phone = document.getElementById('f-phone').value.trim();
+  const email = document.getElementById('f-email').value.trim();
+  if (!name || !phone || !email) {
+    document.getElementById('submitBtn').style.boxShadow = '0 0 0 2px rgba(239,68,68,0.6)';
+    setTimeout(() => document.getElementById('submitBtn').style.boxShadow = '', 2000);
+    document.getElementById('submitText').textContent = '⚠ Please fill in Name, Phone & Email';
+    setTimeout(() => document.getElementById('submitText').textContent = 'Send Message — Let\'s Grow Together 🚀', 2500);
+    return;
+  }
+  document.getElementById('submitBtn').style.background = '#22C55E';
+  document.getElementById('submitText').textContent = '✓ Sent! I\'ll reply within a few hours.';
+  document.getElementById('submitBtn').disabled = true;
+}
+</script>
+</body>
+</html>
